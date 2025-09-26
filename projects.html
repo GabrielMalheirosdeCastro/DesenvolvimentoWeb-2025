@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos - Gabriel Malheiros | Portfolio</title>
+    <meta name="description" content="Explore os projetos desenvolvidos por Gabriel Malheiros, incluindo T-85 X-Wing e Decodificador Morse.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i> <a href="index.html">Gabriel Dev</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="about.html">Sobre</a></li>
+                <li><a href="projects.html" class="active">Projetos</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header style="padding: 120px 0 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Meus Projetos</h1>
+                <p>Explore meus trabalhos e criações em desenvolvimento web</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <!-- Filtros de Projeto -->
+        <section>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="interactive">Interativo</button>
+                <button class="filter-btn" data-filter="responsive">Responsivo</button>
+            </div>
+        </section>
+
+        <!-- Projetos Detalhados -->
+        <section id="projetos-detalhados">
+            
+            <!-- Projeto T-85 X-Wing -->
+            <div class="projeto-detalhado web interactive" data-category="web interactive">
+                <div class="projeto-header">
+                    <img src="assets/images/t85-xwing.jpg" alt="T-85 X-Wing Fighter" onerror="this.src='https://via.placeholder.com/800x400/4a90e2/ffffff?text=T-85+X-Wing+Fighter'" class="projeto-hero-image">
+                    <div class="projeto-overlay">
+                        <h2>T-85 X-Wing Fighter</h2>
+                        <p>Projeto interativo inspirado no universo Star Wars</p>
+                    </div>
+                </div>
+                
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <h3>Sobre o Projeto</h3>
+                        <p>
+                            Uma representação digital detalhada do caça estelar T-85 X-Wing da saga Star Wars. 
+                            Este projeto combina minha paixão por ficção científica com habilidades de desenvolvimento web, 
+                            criando uma experiência interativa e visualmente impressionante.
+                        </p>
+                        
+                        <h4>Características:</h4>
+                        <ul class="projeto-features">
+                            <li><i class="fas fa-check"></i> Visualizações em múltiplos ângulos</li>
+                            <li><i class="fas fa-check"></i> Animações CSS3 suaves</li>
+                            <li><i class="fas fa-check"></i> Interface responsiva</li>
+                            <li><i class="fas fa-check"></i> Detalhes técnicos da nave</li>
+                            <li><i class="fas fa-check"></i> Efeitos visuais imersivos</li>
+                        </ul>
+
+                        <h4>Tecnologias Utilizadas:</h4>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS Grid</span>
+                            <span class="tech-tag">Flexbox</span>
+                            <span class="tech-tag">Animations</span>
+                        </div>
+
+                        <div class="projeto-links">
+                            <a href="#" class="btn-demo"><i class="fas fa-external-link-alt"></i> Ver Demo</a>
+                            <a href="#" class="btn-code"><i class="fab fa-github"></i> Ver Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto Código Morse -->
+            <div class="projeto-detalhado web interactive" data-category="web interactive">
+                <div class="projeto-header">
+                    <img src="assets/images/codigo-morse.jpg" alt="Código Morse Interativo" onerror="this.src='https://via.placeholder.com/800x400/2c3e50/ffffff?text=Morse+Code+Decoder'" class="projeto-hero-image">
+                    <div class="projeto-overlay">
+                        <h2>Decodificador Morse Interativo</h2>
+                        <p>Aplicação web para conversão de texto em código Morse</p>
+                    </div>
+                </div>
+                
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <h3>Sobre o Projeto</h3>
+                        <p>
+                            Uma aplicação web completa para codificação e decodificação de mensagens em código Morse. 
+                            Desenvolvida com foco na experiência do usuário e funcionalidades educativas, 
+                            incluindo referência visual completa do alfabeto Morse.
+                        </p>
+
+                        <!-- Demo Interativo do Morse -->
+                        <div class="morse-demo">
+                            <h4>Experimente Agora:</h4>
+                            <div class="morse-converter">
+                                <input type="text" id="morse-text-input" placeholder="Digite sua mensagem...">
+                                <div class="morse-result" id="morse-result">
+                                    <strong>Código Morse:</strong>
+                                    <div class="morse-output-display">•••−−−•••</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h4>Características:</h4>
+                        <ul class="projeto-features">
+                            <li><i class="fas fa-check"></i> Conversão em tempo real</li>
+                            <li><i class="fas fa-check"></i> Tabela de referência completa</li>
+                            <li><i class="fas fa-check"></i> Suporte a números e letras</li>
+                            <li><i class="fas fa-check"></i> Interface intuitiva</li>
+                            <li><i class="fas fa-check"></i> Efeitos visuais temáticos</li>
+                        </ul>
+
+                        <h4>Tecnologias Utilizadas:</h4>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Local Storage</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+
+                        <div class="projeto-links">
+                            <a href="#" class="btn-demo"><i class="fas fa-external-link-alt"></i> Ver Demo</a>
+                            <a href="#" class="btn-code"><i class="fab fa-github"></i> Ver Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto Portfolio -->
+            <div class="projeto-detalhado web responsive" data-category="web responsive">
+                <div class="projeto-header">
+                    <img src="https://via.placeholder.com/800x400/e74c3c/ffffff?text=Portfolio+Responsivo" alt="Portfolio Responsivo" class="projeto-hero-image">
+                    <div class="projeto-overlay">
+                        <h2>Portfolio Responsivo</h2>
+                        <p>Site pessoal moderno e otimizado</p>
+                    </div>
+                </div>
+                
+                <div class="projeto-content">
+                    <div class="projeto-info">
+                        <h3>Sobre o Projeto</h3>
+                        <p>
+                            Este próprio portfólio é um projeto em si! Desenvolvido com foco em performance, 
+                            SEO e experiência do usuário. Implementa as melhores práticas de desenvolvimento web moderno 
+                            e design responsivo para todos os dispositivos.
+                        </p>
+                        
+                        <h4>Características:</h4>
+                        <ul class="projeto-features">
+                            <li><i class="fas fa-check"></i> Design responsivo</li>
+                            <li><i class="fas fa-check"></i> Otimização SEO</li>
+                            <li><i class="fas fa-check"></i> Performance otimizada</li>
+                            <li><i class="fas fa-check"></i> Animações suaves</li>
+                            <li><i class="fas fa-check"></i> Acessibilidade</li>
+                            <li><i class="fas fa-check"></i> Cross-browser compatibility</li>
+                        </ul>
+
+                        <h4>Tecnologias Utilizadas:</h4>
+                        <div class="tech-stack">
+                            <span class="tech-tag">HTML5 Semântico</span>
+                            <span class="tech-tag">CSS3 Grid/Flexbox</span>
+                            <span class="tech-tag">JavaScript ES6+</span>
+                            <span class="tech-tag">GitHub Pages</span>
+                            <span class="tech-tag">Font Awesome</span>
+                        </div>
+
+                        <div class="projeto-links">
+                            <a href="index.html" class="btn-demo"><i class="fas fa-home"></i> Página Inicial</a>
+                            <a href="https://github.com/GabrielMalheirosdeCastro/DesenvolvimentoWeb-2025" class="btn-code"><i class="fab fa-github"></i> Ver Código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Projetos Futuros -->
+        <section id="projetos-futuros">
+            <h2 class="section-title">Próximos Projetos</h2>
+            <div class="projetos-futuros-grid">
+                
+                <div class="projeto-futuro">
+                    <div class="projeto-futuro-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce Responsivo</h3>
+                    <p>Loja virtual completa com carrinho de compras e sistema de pagamento</p>
+                    <div class="projeto-status">Em Planejamento</div>
+                </div>
+
+                <div class="projeto-futuro">
+                    <div class="projeto-futuro-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Jogo Web Interativo</h3>
+                    <p>Game desenvolvido com HTML5 Canvas e JavaScript puro</p>
+                    <div class="projeto-status">Em Desenvolvimento</div>
+                </div>
+
+                <div class="projeto-futuro">
+                    <div class="projeto-futuro-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>App Web Progressivo</h3>
+                    <p>PWA com funcionamento offline e notificações push</p>
+                    <div class="projeto-status">Próximo</div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/GabrielMalheirosdeCastro" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 Gabriel Malheiros de Castro. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+    <!-- Script específico para a página de projetos -->
+    <script>
+        // Funcionalidade dos filtros
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projetos = document.querySelectorAll('.projeto-detalhado');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active de todos os botões
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Adiciona active ao botão clicado
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                projetos.forEach(projeto => {
+                    if (filter === 'all') {
+                        projeto.style.display = 'block';
+                    } else {
+                        const categories = projeto.getAttribute('data-category');
+                        if (categories.includes(filter)) {
+                            projeto.style.display = 'block';
+                        } else {
+                            projeto.style.display = 'none';
+                        }
+                    }
+                });
+            });
+        });
+
+        // Demo do Morse na página
+        const morseCode = {
+            'A': '•−', 'B': '−•••', 'C': '−•−•', 'D': '−••', 'E': '•',
+            'F': '••−•', 'G': '−−•', 'H': '••••', 'I': '••', 'J': '•−−−',
+            'K': '−•−', 'L': '•−••', 'M': '−−', 'N': '−•', 'O': '−−−',
+            'P': '•−−•', 'Q': '−−•−', 'R': '•−•', 'S': '•••', 'T': '−',
+            'U': '••−', 'V': '•••−', 'W': '•−−', 'X': '−••−', 'Y': '−•−−',
+            'Z': '−−••', '1': '•−−−−', '2': '••−−−', '3': '•••−−', '4': '••••−',
+            '5': '•••••', '6': '−••••', '7': '−−•••', '8': '−−−••', '9': '−−−−•',
+            '0': '−−−−−', ' ': '/'
+        };
+
+        const morseTextInput = document.getElementById('morse-text-input');
+        const morseOutputDisplay = document.querySelector('.morse-output-display');
+
+        if (morseTextInput && morseOutputDisplay) {
+            morseTextInput.addEventListener('input', function() {
+                const text = this.value.toUpperCase();
+                const morseResult = text.split('').map(char => morseCode[char] || char).join(' ');
+                morseOutputDisplay.textContent = morseResult || '•••−−−•••';
+            });
+        }
+    </script>
+</body>
+</html>
