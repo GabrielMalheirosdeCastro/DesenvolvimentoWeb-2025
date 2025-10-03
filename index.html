@@ -2,321 +2,126 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gabriel Malheiros - Portfólio | Desenvolvimento Web</title>
-    
-    <!-- Meta tags para SEO e redes sociais -->
-    <meta name="description" content="Portfólio profissional de Gabriel Malheiros - Desenvolvedor Web especializado em HTML, CSS, JavaScript e projetos interativos.">
-    <meta name="keywords" content="desenvolvedor web, html, css, javascript, portfólio, programação">
-    <meta name="author" content="Gabriel Malheiros">
-    
-    <!-- Open Graph (Facebook, LinkedIn) -->
-    <meta property="og:title" content="Gabriel Malheiros - Desenvolvedor Web">
-    <meta property="og:description" content="Conheça meus projetos e habilidades em desenvolvimento web">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://gabrielmalheirosdecasrto.github.io/DesenvolvimentoWeb-2025">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Gabriel Malheiros - Desenvolvedor Web">
-    <meta name="twitter:description" content="Portfólio profissional com projetos interativos">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
-    
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
-    
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Gabriel Malheiros de Castro</title>
+    <style>
+        body {
+            background: repeating-linear-gradient(
+                135deg,
+                #fff,
+                #fff 40px,
+                #e74c3c 40px,
+                #e74c3c 60px
+            );
+            font-family: Arial, sans-serif;
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            background: rgba(255,255,255,0.9);
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 32px 24px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+        }
+        h1, h2 {
+            color: #e74c3c;
+            margin-top: 0;
+        }
+        .morse-table {
+            margin: 24px 0;
+            border-collapse: collapse;
+            width: 100%;
+        }
+        .morse-table th, .morse-table td {
+            border: 1px solid #e74c3c;
+            padding: 6px 10px;
+            text-align: center;
+        }
+        .morse-table th {
+            background: #e74c3c;
+            color: #fff;
+        }
+        .highlight {
+            background: #fff0f0;
+            border-left: 4px solid #e74c3c;
+            padding-left: 12px;
+            margin: 18px 0;
+        }
+    </style>
 </head>
 <body>
-    <!-- Navegação -->
-    <nav>
-        <div class="nav-container">
-            <div class="logo">
-                <i class="fas fa-code"></i> Gabriel Dev
-            </div>
-            <button class="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Header Principal -->
-    <header id="inicio">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Gabriel Malheiros de Castro</h1>
-                <p>Desenvolvedor Web | Criando experiências digitais incríveis</p>
-                <a href="#projetos" class="cta-button">
-                    <i class="fas fa-rocket"></i> Ver Meus Projetos
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Container Principal -->
     <div class="container">
-        
-        <!-- Seção Sobre -->
-        <section id="sobre">
-            <h2 class="section-title">Sobre Mim</h2>
-            <div class="perfil">
-                <img src="https://via.placeholder.com/200x200/667eea/ffffff?text=GM" alt="Gabriel Malheiros" class="perfil-image">
-                <div class="perfil-info">
-                    <h2>Olá! Eu sou Gabriel</h2>
-                    <p>
-                        Desenvolvedor web apaixonado por tecnologia e inovação. 
-                        Especializado em criar interfaces modernas e funcionais usando 
-                        HTML5, CSS3, JavaScript e outras tecnologias web. 
-                        Sempre em busca de novos desafios e oportunidades de aprendizado.
-                    </p>
-                    <p>
-                        Atualmente cursando Desenvolvimento Web na FAESA, com foco em 
-                        projetos interativos e experiência do usuário. Tenho interesse 
-                        especial em tecnologias emergentes e design responsivo.
-                    </p>
-                </div>
-            </div>
-        </section>
+        <h1>Sobre Mim</h1>
+        <p>
+            Meu nome é Gabriel Malheiros de Castro, sou uma pessoa com autismo e tenho problema de desmotivação e ansiedade, mas procuro fazer meu melhor.
+        </p>
 
-        <!-- Seção Projetos -->
-        <section id="projetos">
-            <h2 class="section-title">Meus Projetos</h2>
-            <div class="projetos-grid">
-                
-                <!-- Projeto 1: T-85 X-Wing -->
-                <div class="projeto-card star-wars-theme">
-                    <img src="assets/images/t85-xwing.jpg" alt="T-85 X-Wing Fighter" class="projeto-image" onerror="this.src='https://via.placeholder.com/400x200/4a90e2/ffffff?text=T-85+X-Wing'">
-                    <h3>T-85 X-Wing Fighter</h3>
-                    <p>
-                        Projeto inspirado no universo Star Wars, apresentando o caça estelar T-85 X-Wing 
-                        com visualizações detalhadas e informações técnicas. Implementação com HTML5, 
-                        CSS3 animations e JavaScript interativo.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">CSS3</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Animations</span>
-                    </div>
-                </div>
-
-                <!-- Projeto 2: Código Morse -->
-                <div class="projeto-card morse-theme">
-                    <img src="assets/images/codigo-morse.jpg" alt="Código Morse Interativo" class="projeto-image" onerror="this.src='https://via.placeholder.com/400x200/2c3e50/ffffff?text=Morse+Code'">
-                    <h3>Decodificador Morse Interativo</h3>
-                    <p>
-                        Aplicação web para conversão de texto em código Morse e vice-versa. 
-                        Interface intuitiva com tabela de referência completa, efeitos sonoros 
-                        e funcionalidade de tradução em tempo real.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">HTML5</span>
-                        <span class="tech-tag">CSS3</span>
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Web Audio API</span>
-                    </div>
-                    
-                    <!-- Funcionalidade Morse Interativa -->
-                    <div class="morse-interactive">
-                        <input type="text" id="morse-input" placeholder="Digite seu texto aqui...">
-                        <div id="morse-output" class="morse-output">•••−−−•••</div>
-                    </div>
-                </div>
-
-                <!-- Projeto 3: Portfólio Responsivo -->
-                <div class="projeto-card">
-                    <img src="https://via.placeholder.com/400x200/e74c3c/ffffff?text=Portfolio" alt="Portfólio Responsivo" class="projeto-image">
-                    <h3>Portfólio Responsivo</h3>
-                    <p>
-                        Site pessoal desenvolvido com foco em design responsivo e performance. 
-                        Inclui animações CSS, JavaScript interativo e otimização para SEO. 
-                        Compatível com todos os dispositivos e navegadores.
-                    </p>
-                    <div class="projeto-tech">
-                        <span class="tech-tag">Responsive</span>
-                        <span class="tech-tag">SEO</span>
-                        <span class="tech-tag">Performance</span>
-                        <span class="tech-tag">Accessibility</span>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Seção Habilidades -->
-        <section id="habilidades">
-            <h2 class="section-title">Minhas Habilidades</h2>
-            <div class="habilidades-grid">
-                
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML5</h3>
-                    <p>Estruturação semântica e acessível</p>
-                    <div class="skill-level">90%</div>
-                </div>
-
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fab fa-css3-alt"></i>
-                    </div>
-                    <h3>CSS3</h3>
-                    <p>Design responsivo e animações</p>
-                    <div class="skill-level">85%</div>
-                </div>
-
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fab fa-js-square"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <p>Interatividade e funcionalidades dinâmicas</p>
-                    <div class="skill-level">80%</div>
-                </div>
-
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <h3>Design Responsivo</h3>
-                    <p>Adaptação para todos os dispositivos</p>
-                    <div class="skill-level">90%</div>
-                </div>
-
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                    <h3>Git & GitHub</h3>
-                    <p>Controle de versão e colaboração</p>
-                    <div class="skill-level">75%</div>
-                </div>
-
-                <div class="habilidade">
-                    <div class="habilidade-icon">
-                        <i class="fas fa-search"></i>
-                    </div>
-                    <h3>SEO</h3>
-                    <p>Otimização para motores de busca</p>
-                    <div class="skill-level">70%</div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Seção Estatísticas -->
-        <section id="estatisticas">
-            <h2 class="section-title">Números</h2>
-            <div class="stats-grid">
-                <div class="stat-item">
-                    <div class="stat-number counter" data-target="15">0</div>
-                    <div class="stat-label">Projetos Concluídos</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number counter" data-target="500">0</div>
-                    <div class="stat-label">Horas de Código</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number counter" data-target="3">0</div>
-                    <div class="stat-label">Linguagens Dominadas</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number counter" data-target="100">0</div>
-                    <div class="stat-label">% Satisfação</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Seção Contato -->
-        <section id="contato">
-            <h2 class="section-title">Vamos Conversar?</h2>
-            <div class="contato-content">
-                <div class="contato-info">
-                    <h3>Entre em Contato</h3>
-                    <p>Estou sempre aberto a novos projetos e oportunidades. Vamos criar algo incrível juntos!</p>
-                    
-                    <div class="contato-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>gabriel.malheiros@exemplo.com</span>
-                    </div>
-                    
-                    <div class="contato-item">
-                        <i class="fab fa-linkedin"></i>
-                        <span>linkedin.com/in/gabriel-malheiros</span>
-                    </div>
-                    
-                    <div class="contato-item">
-                        <i class="fab fa-github"></i>
-                        <span>github.com/GabrielMalheirosdeCastro</span>
-                    </div>
-                    
-                    <div class="contato-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Vitória, ES - Brasil</span>
-                    </div>
-                </div>
-
-                <div class="contato-form">
-                    <form id="contact-form">
-                        <div class="form-group">
-                            <input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Seu Email" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="mensagem" name="mensagem" placeholder="Sua Mensagem" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="submit-btn">
-                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-    </div>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="social-links">
-                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/GabrielMalheirosdeCastro" title="GitHub"><i class="fab fa-github"></i></a>
-                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
-            </div>
-            <p>&copy; 2025 Gabriel Malheiros de Castro. Todos os direitos reservados.</p>
-            <p>Desenvolvido com <i class="fas fa-heart" style="color: #e74c3c;"></i> e muito <i class="fas fa-coffee"></i></p>
+        <h2>Meus Interesses</h2>
+        <p>
+            Eu gosto de montar naves de lego de Star Wars e brincar um pouco mas também gosto de ver filmes e séries de animação e de outras ficção científica.
+        </p>
+        <div class="highlight">
+            T-65 X-Wing de Star Wars<br>
+            Star Fox Corneria Army naves e bases
         </div>
-    </footer>
 
-    <!-- JavaScript -->
-    <script src="js/script.js"></script>
-    
-    <!-- Script adicional para formulário -->
-    <script>
-        document.getElementById('contact-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            alert('Obrigado pela mensagem! Entrarei em contato em breve.');
-            this.reset();
-        });
-    </script>
+        <h2>Uma Reflexão</h2>
+        <p>
+            Eu conhecia alguém que se achava perfeito por causa dessa afirmação falsa: "Todo mundo tem defeitos e fraquezas"; E ele disse: "eu não tenho nenhum defeito ou fraqueza."
+        </p>
+
+        <h2>Meus Sentimentos</h2>
+        <p>
+            Eu sinto que meus esforços não são o bastante só por causa de quedas.
+        </p>
+        <div class="highlight">
+            Naves espaciais em combate
+        </div>
+
+        <h2>Desafio de Código</h2>
+        <p>
+            Se você se acha tão esperto, descubra como a frase: <strong>"Eu sou muito saudável."</strong> com o uso da imagem de código morse.
+        </p>
+
+        <h2>Tabela de Código Morse</h2>
+        <table class="morse-table">
+            <tr>
+                <th>Letra</th>
+                <th>Código Morse</th>
+            </tr>
+            <tr><td>A</td><td>•−</td></tr>
+            <tr><td>B</td><td>−•••</td></tr>
+            <tr><td>C</td><td>−•−•</td></tr>
+            <tr><td>D</td><td>−••</td></tr>
+            <tr><td>E</td><td>•</td></tr>
+            <tr><td>F</td><td>••−•</td></tr>
+            <tr><td>G</td><td>−−•</td></tr>
+            <tr><td>H</td><td>••••</td></tr>
+            <tr><td>I</td><td>••</td></tr>
+            <tr><td>J</td><td>•−−−</td></tr>
+            <tr><td>K</td><td>−•−</td></tr>
+            <tr><td>L</td><td>•−••</td></tr>
+            <tr><td>M</td><td>−−</td></tr>
+            <tr><td>N</td><td>−•</td></tr>
+            <tr><td>O</td><td>−−−</td></tr>
+            <tr><td>P</td><td>•−−•</td></tr>
+            <tr><td>Q</td><td>−−•−</td></tr>
+            <tr><td>R</td><td>•−•</td></tr>
+            <tr><td>S</td><td>•••</td></tr>
+            <tr><td>T</td><td>−</td></tr>
+            <tr><td>U</td><td>••−</td></tr>
+            <tr><td>V</td><td>•••−</td></tr>
+            <tr><td>W</td><td>•−−</td></tr>
+            <tr><td>X</td><td>−••−</td></tr>
+            <tr><td>Y</td><td>−•−−</td></tr>
+            <tr><td>Z</td><td>−−••</td></tr>
+        </table>
+
+        <p style="text-align:center; margin-top:32px; font-weight:bold;">
+            Gabriel Malheiros de Castro
+        </p>
+    </div>
 </body>
 </html>
