@@ -1,32 +1,32 @@
-# 🌟 Portfolio Público - Gabriel Malheiros
+# 🌐 Portfolio Público de Interface Gráfica - Gabriel Malheiros
 
-Bem-vindo ao meu portfólio público! Qualquer pessoa pode acessar e conhecer meus principais projetos, habilidades e experiências em desenvolvimento web.
+Bem-vindo ao meu portfólio público focado em projetos de interface gráfica! Aqui você encontra exemplos práticos de design, usabilidade e interatividade desenvolvidos com tecnologias modernas.
 
 ## Sobre
 
-Este portfólio foi desenvolvido como parte dos estudos na FAESA, utilizando tecnologias modernas e seguindo boas práticas de desenvolvimento.
+Este portfólio foi criado como parte dos estudos na FAESA, destacando projetos de UI/UX, animações e aplicações web interativas.
 
-## Principais Projetos
+## Principais Projetos de Interface Gráfica
 
-- **T-85 X-Wing Fighter**: Visualização interativa com animações CSS3.
-- **Decodificador Morse**: Conversão de texto para código Morse em tempo real.
-- **Portfolio Responsivo**: Design moderno, otimizado para SEO e acessibilidade.
+- **T-85 X-Wing Fighter**: Visualização interativa com animações CSS3 e controles gráficos.
+- **Decodificador Morse**: Interface intuitiva para conversão de texto em código Morse.
+- **Portfolio Responsivo**: Layout adaptável, otimizado para acessibilidade e SEO.
 
-## Tecnologias
+## Tecnologias Utilizadas
 
 - HTML5
-- CSS3 (Grid/Flexbox)
+- CSS3 (Grid, Flexbox, Animações)
 - JavaScript ES6+
 - Font Awesome
 - GitHub Pages
 
-## Como acessar
+## Acesse o Portfólio
 
-Qualquer pessoa pode visualizar online: [Portfolio no GitHub Pages](https://gabrielmalheirosdcastro.github.io/DesenvolvimentoWeb-2025/)
+Visualize online: [Portfolio de Interface Gráfica no GitHub Pages](https://gabrielmalheirosdcastro.github.io/DesenvolvimentoWeb-2025/)
 
-Ou pesquise por "Gabriel Malheiros DesenvolvimentoWeb-2025" no Google para encontrar facilmente.
+Ou pesquise por "Gabriel Malheiros Interface Gráfica" no Google.
 
-## Estrutura
+## Estrutura do Projeto
 
 ```
 DesenvolvimentoWeb-2025/
@@ -50,4 +50,4 @@ DesenvolvimentoWeb-2025/
 
 ---
 
-⭐ Se gostou do projeto, deixe uma estrela!
+⭐ Se gostou do portfólio, deix 
