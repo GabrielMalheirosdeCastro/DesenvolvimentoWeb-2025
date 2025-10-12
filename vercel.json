@@ -1,44 +1,60 @@
 {
   "version": 2,
   "name": "desenvolvimento-web-2025",
-  "builds": [
-    {
-      "src": "**/*.html",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "**/*.css",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "**/*.js",
-      "use": "@vercel/static"
-    }
-  ],
   "routes": [
     {
       "src": "/",
       "dest": "/index.html"
     },
     {
-      "src": "/about",
+      "src": "/about/?",
       "dest": "/about.html"
     },
     {
-      "src": "/projects",
+      "src": "/projects/?",
       "dest": "/projects.html"
     },
     {
-      "src": "/trabalho",
+      "src": "/trabalho/?",
       "dest": "/trabalhoWeb.html"
     },
     {
-      "src": "/(.*)",
+      "src": "/trabalho-redirect/?",
+      "dest": "/trabalhoWeb-redirect.html"
+    },
+    {
+      "src": "/css/(.*)",
+      "dest": "/css/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/js/(.*)",
+      "dest": "/js/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/(.*\\.(html|css|js|png|jpg|jpeg|gif|svg|ico|woff|woff2|ttf|otf|webp))",
       "dest": "/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/404.html",
+      "status": 404
     }
   ],
-  "trailingSlash": false,
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
