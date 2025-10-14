@@ -1,0 +1,19 @@
+# Links dos Wireframes - Portfolio Gabriel Malheiros
+
+## Figma (Recomendado)
+https://www.figma.com/design/exemplo-portfolio-gabriel-malheiros
+
+## Wireframes Criados
+- wireframe-desktop.png - Layout para desktop (1200px+)
+- wireframe-mobile.png - Layout para mobile (320px-768px)
+
+## Observações
+- Wireframes seguem princípios de design responsivo
+- Estrutura semântica HTML5 mapeada
+- Navegação consistente entre páginas
+- Foco na usabilidade e acessibilidade
+
+## Ferramentas Utilizadas
+- Figma (versão web)
+- Princípios de UI/UX Design
+- Mobile First Approach

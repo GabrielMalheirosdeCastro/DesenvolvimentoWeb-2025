@@ -2,9 +2,17 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Gabriel Malheiros de Castro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Malheiros de Castro - Portfolio Desenvolvedor Web</title>
+    <meta name="description" content="Portfolio de Gabriel Malheiros de Castro - Desenvolvedor Web, projetos em HTML5, CSS3 e JavaScript">
+    
+    <!-- CSS3 Externo (estrutura obrigatória) -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- CSS Específico da página -->
     <style>
-        body {
+        /* Estilos específicos para a página inicial */
+        .hero-section {
             background: repeating-linear-gradient(
                 135deg,
                 #fff,
@@ -12,116 +20,199 @@
                 #e74c3c 40px,
                 #e74c3c 60px
             );
-            font-family: Arial, sans-serif;
-            color: #222;
-            margin: 0;
-            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
+        
         .container {
-            background: rgba(255,255,255,0.9);
-            max-width: 700px;
+            background: rgba(255,255,255,0.95);
+            max-width: 800px;
             margin: 40px auto;
             padding: 32px 24px;
             border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
         }
-        h1, h2 {
-            color: #e74c3c;
-            margin-top: 0;
-        }
+        
         .morse-table {
             margin: 24px 0;
             border-collapse: collapse;
             width: 100%;
         }
+        
         .morse-table th, .morse-table td {
             border: 1px solid #e74c3c;
-            padding: 6px 10px;
+            padding: 8px 12px;
             text-align: center;
         }
+        
         .morse-table th {
             background: #e74c3c;
             color: #fff;
+            font-weight: 600;
         }
+        
         .highlight {
             background: #fff0f0;
             border-left: 4px solid #e74c3c;
-            padding-left: 12px;
+            padding: 12px 16px;
             margin: 18px 0;
+            border-radius: 4px;
+        }
+
+        /* Design Responsivo */
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 24px 16px;
+            }
+            
+            .morse-table th, .morse-table td {
+                padding: 6px 8px;
+                font-size: 0.9rem;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Sobre Mim</h1>
-        <p>
-            Meu nome é Gabriel Malheiros de Castro, sou uma pessoa com autismo e tenho problema de desmotivação e ansiedade, mas procuro fazer meu melhor.
-        </p>
-
-        <h2>Meus Interesses</h2>
-        <p>
-            Eu gosto de montar naves de lego de Star Wars e brincar um pouco mas também gosto de ver filmes e séries de animação e de outras ficção científica.
-        </p>
-        <div class="highlight">
-            T-65 X-Wing de Star Wars<br>
-            Star Fox Corneria Army naves e bases
+    <!-- Navegação Semântica -->
+    <nav role="navigation" aria-label="Navegação principal">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html" aria-label="Página inicial">Gabriel Dev</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="about.html">Sobre</a></li>
+                <li><a href="projects.html">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
         </div>
+    </nav>
 
-        <h2>Uma Reflexão</h2>
-        <p>
-            Eu conhecia alguém que se achava perfeito por causa dessa afirmação falsa: "Todo mundo tem defeitos e fraquezas"; E ele disse: "eu não tenho nenhum defeito ou fraqueza."
-        </p>
-
-        <h2>Meus Sentimentos</h2>
-        <p>
-            Eu sinto que meus esforços não são o bastante só por causa de quedas.
-        </p>
-        <div class="highlight">
-            Naves espaciais em combate
+    <!-- Cabeçalho Principal -->
+    <header class="hero-section">
+        <div class="container">
+    <!-- Cabeçalho Principal -->
+    <header class="hero-section">
+        <div class="container">
+            <h1>Gabriel Malheiros de Castro</h1>
+            <p class="hero-subtitle">Desenvolvedor Web | Estudante FAESA | Portfolio Público</p>
         </div>
+    </header>
 
-        <h2>Desafio de Código</h2>
-        <p>
-            Se você se acha tão esperto, descubra como a frase: <strong>"Eu sou muito saudável."</strong> com o uso da imagem de código morse.
-        </p>
+    <!-- Conteúdo Principal -->
+    <main>
+        <div class="container">
+            <!-- Seção Sobre Mim -->
+            <section id="sobre" aria-labelledby="sobre-titulo">
+                <h2 id="sobre-titulo">Sobre Mim</h2>
+                <p>
+                    Meu nome é Gabriel Malheiros de Castro, sou uma pessoa com autismo e tenho problema de desmotivação e ansiedade, mas procuro fazer meu melhor.
+                </p>
+            </section>
 
-        <h2>Tabela de Código Morse</h2>
-        <table class="morse-table">
-            <tr>
-                <th>Letra</th>
-                <th>Código Morse</th>
-            </tr>
-            <tr><td>A</td><td>•−</td></tr>
-            <tr><td>B</td><td>−•••</td></tr>
-            <tr><td>C</td><td>−•−•</td></tr>
-            <tr><td>D</td><td>−••</td></tr>
-            <tr><td>E</td><td>•</td></tr>
-            <tr><td>F</td><td>••−•</td></tr>
-            <tr><td>G</td><td>−−•</td></tr>
-            <tr><td>H</td><td>••••</td></tr>
-            <tr><td>I</td><td>••</td></tr>
-            <tr><td>J</td><td>•−−−</td></tr>
-            <tr><td>K</td><td>−•−</td></tr>
-            <tr><td>L</td><td>•−••</td></tr>
-            <tr><td>M</td><td>−−</td></tr>
-            <tr><td>N</td><td>−•</td></tr>
-            <tr><td>O</td><td>−−−</td></tr>
-            <tr><td>P</td><td>•−−•</td></tr>
-            <tr><td>Q</td><td>−−•−</td></tr>
-            <tr><td>R</td><td>•−•</td></tr>
-            <tr><td>S</td><td>•••</td></tr>
-            <tr><td>T</td><td>−</td></tr>
-            <tr><td>U</td><td>••−</td></tr>
-            <tr><td>V</td><td>•••−</td></tr>
-            <tr><td>W</td><td>•−−</td></tr>
-            <tr><td>X</td><td>−••−</td></tr>
-            <tr><td>Y</td><td>−•−−</td></tr>
-            <tr><td>Z</td><td>−−••</td></tr>
-        </table>
+            <!-- Seção Interesses -->
+            <section id="interesses" aria-labelledby="interesses-titulo">
+                <h2 id="interesses-titulo">Meus Interesses</h2>
+                <p>
+                    Eu gosto de montar naves de lego de Star Wars e brincar um pouco mas também gosto de ver filmes e séries de animação e de outras ficção científica.
+                </p>
+                <div class="highlight">
+                    T-65 X-Wing de Star Wars<br>
+                    Star Fox Corneria Army naves e bases
+                </div>
+            </section>
 
-        <p style="text-align:center; margin-top:32px; font-weight:bold;">
-            Gabriel Malheiros de Castro
-        </p>
-    </div>
+            <!-- Seção Reflexão -->
+            <section id="reflexao" aria-labelledby="reflexao-titulo">
+                <h2 id="reflexao-titulo">Uma Reflexão</h2>
+                <p>
+                    Eu conhecia alguém que se achava perfeito por causa dessa afirmação falsa: "Todo mundo tem defeitos e fraquezas"; E ele disse: "eu não tenho nenhum defeito ou fraqueza."
+                </p>
+            </section>
+
+            <!-- Seção Sentimentos -->
+            <section id="sentimentos" aria-labelledby="sentimentos-titulo">
+                <h2 id="sentimentos-titulo">Meus Sentimentos</h2>
+                <p>
+                    Eu sinto que meus esforços não são o bastante só por causa de quedas.
+                </p>
+                <div class="highlight">
+                    Naves espaciais em combate
+                </div>
+            </section>
+
+            <!-- Seção Desafio Interativo -->
+            <section id="desafio" aria-labelledby="desafio-titulo">
+                <h2 id="desafio-titulo">Desafio de Código</h2>
+                <p>
+                    Se você se acha tão esperto, descubra como a frase: <strong>"Eu sou muito saudável."</strong> com o uso da imagem de código morse.
+                </p>
+
+                <h3>Tabela de Código Morse</h3>
+                <table class="morse-table" role="table" aria-label="Tabela de conversão alfabeto para código morse">
+                    <thead>
+                        <tr>
+                            <th scope="col">Letra</th>
+                            <th scope="col">Código Morse</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tbody>
+                        <tr><td>A</td><td>•−</td></tr>
+                        <tr><td>B</td><td>−•••</td></tr>
+                        <tr><td>C</td><td>−•−•</td></tr>
+                        <tr><td>D</td><td>−••</td></tr>
+                        <tr><td>E</td><td>•</td></tr>
+                        <tr><td>F</td><td>••−•</td></tr>
+                        <tr><td>G</td><td>−−•</td></tr>
+                        <tr><td>H</td><td>••••</td></tr>
+                        <tr><td>I</td><td>••</td></tr>
+                        <tr><td>J</td><td>•−−−</td></tr>
+                        <tr><td>K</td><td>−•−</td></tr>
+                        <tr><td>L</td><td>•−••</td></tr>
+                        <tr><td>M</td><td>−−</td></tr>
+                        <tr><td>N</td><td>−•</td></tr>
+                        <tr><td>O</td><td>−−−</td></tr>
+                        <tr><td>P</td><td>•−−•</td></tr>
+                        <tr><td>Q</td><td>−−•−</td></tr>
+                        <tr><td>R</td><td>•−•</td></tr>
+                        <tr><td>S</td><td>•••</td></tr>
+                        <tr><td>T</td><td>−</td></tr>
+                        <tr><td>U</td><td>••−</td></tr>
+                        <tr><td>V</td><td>•••−</td></tr>
+                        <tr><td>W</td><td>•−−</td></tr>
+                        <tr><td>X</td><td>−••−</td></tr>
+                        <tr><td>Y</td><td>−•−−</td></tr>
+                        <tr><td>Z</td><td>−−••</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <!-- Rodapé Semântico -->
+    <footer role="contentinfo" id="contato">
+        <div class="container">
+            <section aria-labelledby="contato-titulo">
+                <h2 id="contato-titulo">Contato</h2>
+                <address>
+                    <p><strong>Gabriel Malheiros de Castro</strong></p>
+                    <p>Desenvolvedor Web - FAESA</p>
+                    <p>Email: <a href="mailto:contato@gabrielmalheiros.dev">contato@gabrielmalheiros.dev</a></p>
+                </address>
+            </section>
+            
+            <div class="footer-info">
+                <p>&copy; 2025 Gabriel Malheiros de Castro. Todos os direitos reservados.</p>
+                <p>Projeto desenvolvido para disciplina de Desenvolvimento Web - FAESA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para Interatividade -->
+    <script src="js/script.js"></script>
 </body>
 </html>
