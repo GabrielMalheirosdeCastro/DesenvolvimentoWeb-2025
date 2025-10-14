@@ -31,24 +31,54 @@ Este portfólio foi criado como parte dos estudos em Desenvolvimento Web na FAES
 - Pesquise por "Gabriel Malheiros Desenvolvimento Web" no Google
 - Acesse diretamente pelos links acima
 
-## 📁 Estrutura do Projeto
+## 📁 Estrutura do Projeto (Conforme Obrigatório)
 
 ```
-DesenvolvimentoWeb-2025/
-├── index.html              # Página principal com decodificador Morse
-├── about.html              # Página sobre o projeto
-├── projects.html           # Galeria de projetos
-├── trabalhoWeb.html        # Trabalho acadêmico
-├── trabalhoWeb-redirect.html # Redirecionamento
-├── css/
-│   └── style.css          # Estilos principais
-├── js/
-│   └── script.js          # Interatividade JavaScript
+portfolio-web/
+├── wireframes/
+│   ├── wireframe-desktop.md    # Layout desktop (1200px+)
+│   ├── wireframe-mobile.md     # Layout mobile (320px-768px)
+│   └── link-figma.txt          # Links dos wireframes no Figma
+├── index.html                  # ✅ Página principal com HTML5 semântico
+├── style.css                   # ✅ CSS3 principal na raiz
 ├── assets/
-│   └── images/            # Imagens e recursos
-├── README.md              # Documentação
-└── vercel.json            # Configuração do Vercel
+│   ├── images/                 # ✅ Imagens e recursos visuais
+│   └── fonts/                  # ✅ Fontes personalizadas (opcional)
+├── README.md                   # ✅ Documentação completa
+├── about.html                  # Página sobre (adicional)
+├── projects.html               # Galeria de projetos (adicional)
+├── js/
+│   └── script.js              # JavaScript para interatividade
+└── css/
+    └── style.css              # CSS auxiliar (mantido para compatibilidade)
 ```
+
+## ✅ Requisitos Atendidos
+
+### 🏗️ **HTML5 Semântico**
+- ✅ Tags semânticas: `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`
+- ✅ Estrutura clara e acessível
+- ✅ Atributos ARIA para melhor acessibilidade
+
+### 🎨 **CSS3 para Estilização**
+- ✅ CSS3 moderno com Grid e Flexbox
+- ✅ Demonstração de conhecimento próprio (sem dependência total de frameworks)
+- ✅ Animações e transições suaves
+
+### 📱 **Design Responsivo**
+- ✅ Mobile First approach
+- ✅ Breakpoints para desktop (1200px+) e mobile (320px-768px)
+- ✅ Layout adaptável testado em diferentes dispositivos
+
+### 🧹 **Código Limpo e Organizado**
+- ✅ Comentários explicativos no código
+- ✅ Indentação consistente
+- ✅ Nomenclatura semântica de classes e IDs
+
+### 🔀 **Versionamento com Git**
+- ✅ Mais de 5 commits com mensagens descritivas
+- ✅ Evolução clara do projeto através dos commits
+- ✅ Estrutura obrigatória implementada
 
 ## 🚀 Deploy e Publicação
 
